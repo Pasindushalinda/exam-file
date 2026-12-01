@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page Turners Book Club</title>
+    <script>
+      function register(){
+        var message = ""
+        var memberName = document.getElementById("memberName").value
+        var memberEmail = document.getElementById("email").value
+
+        // Add your code to store the input age in the memberAge variable
+        var memberAge=document.getElementById("age").value
+
+
+        /* Regular expression that allows one uppercase letter followed by
+        one or more lowercase letters, followed by a space, followed by
+        one uppercase letter, followed by one or more lowercase letters */
+        var acceptableName = /^[A-Z]{1}[a-z]+\s[A-Z]{1}[a-z]+$/
+
+        // Add your regular expression for the email address
+        var acceptableemail=/^{1}[a-z]{@}{1}[a-z]+{.}{3}[a-z]+$/
+
+
+        // An error is displayed if the member's name is invalid
+        if (acceptableName.test(memberName) === false){
+          message = "Member name does not meet requirements"
+        }
+
+        /* Add your code to
+             validate the email address
+             validate the age
+             display the details of a valid member */
+        if (acceptableemail.test(memberEmail) === false){
+          message="member email does not meet requirements"
+        }
+
+        if (memberAge<10) {
+          message="member age not meet requirements "
+        }
+
+        
+
+
+
+
+
+
+
+
+
+
+        // Display the message on the web page
+        document.getElementById("message").innerHTML = message
+      }
+    </script>
+</head>
+<body>
+    <h2>Book Club Member Registration</h2>
+
+    <p>
+      <label for="memberName">Member name *:</label>
+      <input type="text" id="memberName">
+    </p>
+
+    <p>
+      <label for="email">Email address *:</label>
+      <input type="text" id="email">
+    </p>
+
+    <p>
+      <label for="age">Age *:</label>
+      <input type="number" id="age">
+    </p>
+
+    <p>
+      <input type="button" onclick="register()" value="Register New Member">
+    </p>
+
+    <p id="message"></p>
+</body>
+</html>

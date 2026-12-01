@@ -1,0 +1,163 @@
+header{
+	background-color: #ACE1AF;
+	border-bottom: 4px solid black;
+	border-top: 4px solid black;
+}
+
+header h1{
+	text-align: center;
+	float: Georgia;
+	font-size: 26px;
+}
+
+header h2{
+	font-style: italic;
+	font-size: 18px;
+	text-align: center;
+}
+
+#book{
+	height: 80px;
+	float: left;
+}
+
+nav{
+	background-color: #004953;
+	text-align: right;
+
+}
+
+nav a{
+	font-size: 16px;
+	color: #FFFFFF;
+	text-decoration: none;
+	
+}
+
+article h2{
+	text-align: center;
+	font-size: 22px;
+
+
+}
+
+article p{
+	font-size: 16px;
+}
+
+#meetings p{
+	text-align: right;
+
+}
+
+#monthly{
+	width: 100%;
+}
+
+#meeting{
+	width: 100%;
+}
+
+footer{
+	background-color: #ACE1AF;
+	font-size: 16px;
+	text-align: right;
+}
+
+footer a{
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+
+
+
+
+
+
+@media only screen and (min-width: 600px){
+
+header{
+	background-color: #ACE1AF;
+	border-bottom: 4px solid black;
+	border-top: 4px solid black;
+}
+
+header h1{
+	text-align: center;
+	float: Georgia;
+	font-size: 36px;
+}
+
+header h2{
+	font-style: italic;
+	font-size: 30px;
+	text-align: center;
+}
+
+#book{
+	height: 80px;
+	float: left;
+}
+
+nav{
+	background-color: #004953;
+	text-align: right;
+
+}
+
+nav a{
+	font-size: 20px;
+	color: #FFFFFF;
+	text-decoration: none;
+	
+}
+
+article h2{
+	text-align: left;
+	font-size: 32px;
+
+
+}
+
+article p{
+	font-size: 16px;
+}
+
+#meetings p{
+	text-align: right;
+
+}
+
+#monthly{
+	width: 250px;
+	border: 4px solid darkolivegreen;
+	float: left;
+}
+
+#meeting{
+	width: 250px;
+	border: 4px solid darkolivegreen;
+	float: right;
+}
+
+footer{
+	background-color: #ACE1AF;
+	font-size: 16px;
+	text-align: right;
+}
+
+footer a{
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+}

@@ -1,0 +1,123 @@
+header{
+	background-color: #ACE1AF;
+	position: relative;
+	border-bottom: 4px solid black;
+	border-top: 4px solid black;
+
+}
+#heading1{
+	position: absolute;
+	font-size: 26px;
+	top:3px;
+	left:300px;
+	font-family: Georgia;
+}
+#heading2{
+	position: absolute;
+	font-size: 18px;
+	top:30px;
+	left:300px;
+	font-style:italic;
+	font-family: Arial;
+}
+#article1{
+	font-style: Verdana;
+	position: relative;
+}
+#details{
+	font-style: Verdana;
+	position: relative;
+}
+#topic1{
+	text-align: center;
+	font-size: 22px;
+	color: green;
+	font-weight: bold;
+}
+p{
+	font-size: 16px;
+}
+#topic2{
+	text-align: center;
+	font-size: 22px;
+	color: green;
+	font-weight: bold;
+}
+#bookmeeting{
+	width: 100%;
+}
+#monthlybook{
+	width:100%;
+}
+#nav{
+	background-color: #004953;
+	font-size: 16px;
+	color: #FFFFFF;
+	text-align: right;
+
+}
+footer{
+	background-color: #ACE1AF;
+	
+}
+#footer{
+	color:#FFFFFF;
+	text-align: right;
+	font-size: 16px;
+}
+a{
+	color: #FFFFFF;
+	text-decoration: none;
+	text-align: right;
+}
+@media only screen and (min-width: 600px)
+
+#nav{
+	font-size: 20px;
+}
+header{
+	background-color: #ACE1AF;
+	position: relative;
+	border-bottom: 4px solid black;
+	border-top: 4px solid black;
+
+}
+#heading1{
+	position: absolute;
+	font-size: 20px;
+	top:3px;
+	left:300px;
+	font-family: Georgia;
+}
+#heading2{
+	position: absolute;
+	font-size: 20px;
+	top:30px;
+	left:300px;
+	font-style:italic;
+	font-family: Arial;
+}
+#topic1{
+	text-align: left;
+	font-size: 22px;
+	color: green;
+	font-weight: bold;
+}
+#topic1{
+	text-align: left;
+	font-size: 22px;
+	color: green;
+	font-weight: bold;
+}
+#bookmeeting{
+	width: 250px;
+	border:2px #556B2F;
+	border-radius: 20%;
+	float:left;
+}
+#monthlybook{
+	width:250px;
+	border:2px #556B2F;
+	border-radius: 20%;
+	float: right;
+}

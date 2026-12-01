@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Page Turners Book Club</title>
+
+    <script>
+      // Function to display books based on the selected category
+      function displayBooks(){
+
+        var bookCategory = document.getElementById("bookCategory").value
+        var bookList = document.getElementById("bookList")
+
+        // Add your code to clear the existing book list
+        
+
+
+        /* Add your code to display the relevant book titles
+           for the selected category.
+
+           Classic Literature:
+           The Secret Garden
+           Pride and Prejudice
+           Oliver Twist
+
+           Children's Books:
+           Matilda
+           Charlotte's Web
+           The Jungle Book */
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      }
+
+      // Function to display the selected book title
+      function showBook(){
+
+        // Store the selected book title in a variable
+        
+
+        // Display the selected book title in the selectedBook paragraph
+        
+        
+      }
+    </script>
+</head>
+
+<body>
+    <h2>Page Turners Book Club</h2>
+
+    <p>
+      <label for="bookCategory">Select book category:</label>
+      <select id="bookCategory" onchange="displayBooks()">
+        <option value="">Select a category</option>
+        <option value="classic">Classic Literature</option>
+        <option value="children">Children's Books</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="bookList">Select a book:</label>
+      <select id="bookList" onchange="showBook()">
+        <option value="">Select a book</option>
+      </select>
+    </p>
+
+    <p id="selectedBook"></p>
+</body>
+</html>

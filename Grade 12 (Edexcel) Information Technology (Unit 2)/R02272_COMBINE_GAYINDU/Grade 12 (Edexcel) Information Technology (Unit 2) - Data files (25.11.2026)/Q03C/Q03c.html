@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q03c</title>
+
+    <style>
+        img {
+            width: 300px;
+            position: absolute;
+            bottom: 0;
+        }
+
+        .hardware {
+            margin-top: 20px;
+        }
+    </style>
+
+    <script>
+        var images = [
+            "computer.jpg",
+            "keyboard.jpg",
+            "mouse.jpg",
+            "printer.jpg",
+            "scanner.jpg"
+        ];
+
+        var imgNum = 0;
+
+        function showHardware() {
+            // Image source set to the correct image number
+            document.getElementById("hardwareImage").src =
+                images[imgNum];
+
+            // Add your code here
+
+       
+            document.getElementById("hardwareImage").src=images[imgNum+1];
+
+            document.getElementById("hardwareImage").src=images[imgNum+2];
+
+            document.getElementById("hardwareImage").src=images[imgNum+3];
+
+            document.getElementById("hardwareImage").src=images[imgNum+4];
+
+
+
+
+
+
+
+
+
+
+
+            // Image changed every half second
+            setTimeout(showHardware, 500);
+        }
+
+        function openModal() {
+            document.getElementById("myModal").style.display = "block";
+        }
+
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+
+        function filterHardware(category) {
+            var items = document.getElementsByClassName("hardware");
+
+            for (var i = 0; i < items.length; i++) {
+                if (category == "all" ||
+                    items[i].getAttribute("data-category") == category) {
+                    items[i].style.display = "block";
+                } else {
+                    items[i].style.display = "none";
+                }
+            }
+        }
+
+        function openTab(tabName) {
+            var tabs = document.getElementsByClassName("tabContent");
+
+            for (var i = 0; i < tabs.length; i++) {
+                tabs[i].style.display = "none";
+            }
+
+            document.getElementById(tabName).style.display = "block";
+        }
+    </script>
+</head>
+
+<body onload="showHardware()">
+
+    <h2>Computer Hardware</h2>
+
+    <img id="hardwareImage" alt="Computer hardware slideshow">
+
+    <div style="margin-top: 20px;">
+
+        <button onclick="openModal()">
+            More Information
+        </button>
+
+        <label for="category">Filter by category:</label>
+
+        <select id="category" onchange="filterHardware(this.value)">
+            <option value="all">All Hardware</option>
+            <option value="input">Input Devices</option>
+            <option value="output">Output Devices</option>
+        </select>
+
+    </div>
+
+    <div id="myModal" style="display:none;">
+        <h3>Computer Hardware Information</h3>
+        <p>Computer hardware includes physical devices such as keyboards,
+        monitors, printers and scanners.</p>
+        <button onclick="closeModal()">Close</button>
+    </div>
+
+    <h3>Hardware List</h3>
+
+    <p class="hardware" data-category="input">Keyboard - Input Device</p>
+    <p class="hardware" data-category="input">Mouse - Input Device</p>
+    <p class="hardware" data-category="output">Monitor - Output Device</p>
+    <p class="hardware" data-category="output">Printer - Output Device</p>
+    <p class="hardware" data-category="input">Scanner - Input Device</p>
+
+    <h3>Learn More</h3>
+
+    <button onclick="openTab('inputTab')">Input Devices</button>
+    <button onclick="openTab('outputTab')">Output Devices</button>
+
+    <div id="inputTab" class="tabContent">
+        <h4>Input Devices</h4>
+        <p>Input devices are used to enter data into a computer.</p>
+    </div>
+
+    <div id="outputTab" class="tabContent" style="display:none;">
+        <h4>Output Devices</h4>
+        <p>Output devices present information processed by a computer.</p>
+    </div>
+
+</body>
+</html>
